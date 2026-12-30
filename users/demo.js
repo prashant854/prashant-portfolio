@@ -28,7 +28,7 @@ window.PORTFOLIO = {
       "Teacher"
     ],
     "tagline": "I build software and AI powered applications, and I teach others how to build them.",
-    "photo": "images/demo/prashant.png",
+    "photo": "images/demo/profile.jpeg",
     "primaryButton": {
       "label": "View my work",
       "href": "#projects"
@@ -42,7 +42,7 @@ window.PORTFOLIO = {
     {
       "icon": "github",
       "label": "GitHub",
-      "url": "https://github.com/"
+      "url": "https://github.com/prashant854"
     },
     {
       "icon": "linkedin",
@@ -65,7 +65,7 @@ window.PORTFOLIO = {
     "eyebrow": "About me",
     "title": "Get to know me",
     "heading": "Software Engineer, AI Engineer and Teacher",
-    "photo": "images/demo/about.png",
+    "photo": "images/demo/profile1.jpg",
     "paragraphs": [
       "I am Prashant Shrestha, a software engineer and AI engineer based in Kathmandu, Nepal. I enjoy turning ideas into useful, reliable products.",
       "I am also a teacher. I like explaining difficult topics in a simple way and helping students learn by building real things."
@@ -74,34 +74,34 @@ window.PORTFOLIO = {
   "projects": {
     "navLabel": "Projects",
     "eyebrow": "Portfolio",
-    "title": "Selected work",
+    "title": "ASL Detection",
     "liveLabel": "Live demo",
     "codeLabel": "GitHub",
     "items": [
       {
-        "title": "Task Board",
-        "description": "A drag and drop board that helps small teams see what is being worked on and what is stuck.",
-        "image": "images/demo/project-1.svg",
-        "tags": [
-          "Django",
-          "JavaScript",
-          "PostgreSQL"
-        ],
-        "live": "https://example.com",
-        "github": "https://github.com/"
-      },
-      {
-        "title": "Shop Dashboard",
-        "description": "Daily sales, stock levels and best sellers for a neighbourhood shop, on one screen.",
-        "image": "images/demo/project-2.svg",
+        "title": "ASL Detection",
+        "description": "Developed a real-time American Sign Language (ASL) recognition system that uses a webcam to detect hand gestures and identify corresponding sign language letters. The system integrates YOLO for hand detection and a VGG16-based Convolutional Neural Network (CNN) for gesture classification.",
+        "image": "images/demo/project1.png",
         "tags": [
           "Python",
-          "Charts",
-          "REST API"
+          "Yolo",
+          "OpenCV"
         ],
-        "live": "https://example.com",
+        "live": "https://huggingface.co/spaces/prashantcmp/asl",
         "github": "https://github.com/"
-      }
+      },
+      // {
+      //   // "title": "Shop Dashboard",
+      //   // "description": "Daily sales, stock levels and best sellers for a neighbourhood shop, on one screen.",
+      //   // "image": "images/demo/project-2.svg",
+      //   // "tags": [
+      //   //   "Python",
+      //   //   "Charts",
+      //   //   "REST API"
+      //   // ],
+      //   // "live": "",
+      //   // "github": "https://github.com/"
+      // }
     ]
   },
   "contact": {
@@ -109,7 +109,7 @@ window.PORTFOLIO = {
     "eyebrow": "Contact",
     "title": "Let's build something together",
     "text": "Have a project in mind or just want to say hi? My inbox is always open.",
-    "email": "you@example.com",
+    "email": "prashantstha266@gmail.com",
     "phone": "",
     "location": "Kathmandu, Nepal",
     "form": {
