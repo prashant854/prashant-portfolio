@@ -93,7 +93,7 @@ window.PORTFOLIO = {
       {
         "title": "Mobile Shop Website",
         "description": "DDeveloped a Mobile Shop Management System as an academic project to understand and implement the fundamentals of software development and database management. The project is designed to manage mobile phone information, product details, customer records, sales, and inventory efficiently.",
-        "image": "images/demo/ecom.png",
+        "image": "images/demo/project1.png",
         "tags": [
           "React"
         ],
