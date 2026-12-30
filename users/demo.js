@@ -90,18 +90,16 @@ window.PORTFOLIO = {
         "live": "https://huggingface.co/spaces/prashantcmp/asl",
         "github": "https://github.com/"
       },
-      // {
-      //   // "title": "Shop Dashboard",
-      //   // "description": "Daily sales, stock levels and best sellers for a neighbourhood shop, on one screen.",
-      //   // "image": "images/demo/project-2.svg",
-      //   // "tags": [
-      //   //   "Python",
-      //   //   "Charts",
-      //   //   "REST API"
-      //   // ],
-      //   // "live": "",
-      //   // "github": "https://github.com/"
-      // }
+      {
+        "title": "Mobile Shop Website",
+        "description": "DDeveloped a Mobile Shop Management System as an academic project to understand and implement the fundamentals of software development and database management. The project is designed to manage mobile phone information, product details, customer records, sales, and inventory efficiently.",
+        "image": "images/demo/ecom.png",
+        "tags": [
+          "React"
+        ],
+        "live": "https://newmobileplus.netlify.app/",
+        // "github": "https://github.com/"
+      }
     ]
   },
   "contact": {
